@@ -1,0 +1,198 @@
+ .body {
+   font-family: Arial, Helvetica, sans-serif;
+   background: #eef7fc;
+   color: #222;
+ }
+
+ .header {
+   background: #0099ff;
+   color: #fff;
+   text-align: center;
+   padding: 25px 15px;
+ }
+
+ .header h1 {
+   font-size: 26px;
+   font-weight: bold;
+ }
+
+
+ .nav {
+   background: #1e90ff;
+   display: flex;
+   padding: 10px 15px;
+ }
+
+ .nav a {
+   color: #fff;
+   text-decoration: none;
+   font-weight: bold;
+   margin-right: 25px;
+   font-size: 15px;
+ }
+
+ .nav a:hover {
+   text-decoration: underline;
+ }
+
+
+ .container {
+   max-width: 1000px;
+   margin: 0 auto;
+   background: #fff;
+   padding: 30px;
+ }
+
+ .h2 {
+   color: #000080;
+   font-size: 22px;
+   margin-bottom: 15px;
+ }
+
+ .p {
+   margin-bottom: 12px;
+   line-height: 1.6;
+   font-size: 15px;
+ }
+
+ .hr {
+   border: none;
+   border-top: 1px solid #ccc;
+   margin: 25px 0;
+ }
+
+
+ .foto-box img {
+   max-width: 100%;
+   border: 1px solid #ddd;
+   padding: 4px;
+   display: block;
+ }
+
+ .sumber {
+   margin-top: 10px;
+   font-size: 14px;
+ }
+
+ .sumber a {
+   color: #0645AD;
+   text-decoration: underline;
+ }
+
+
+ table {
+   width: 100%;
+   border-collapse: collapse;
+   margin: 15px 0 25px;
+ }
+
+ table th,
+ table td {
+   border: 1px solid #ccc;
+   padding: 10px;
+   font-size: 14px;
+   text-align: center;
+ }
+
+ table th {
+   background: #00c3ff;
+   color: #fff;
+ }
+
+ table td:first-child {
+   text-align: left;
+ }
+
+ table tr:nth-child(even) td {
+   background: #f5f5f5;
+ }
+
+
+ form {
+   background: #f5f5f5;
+   border: 1px solid #ddd;
+   padding: 20px;
+ }
+
+ .form-group {
+   margin-bottom: 18px;
+ }
+
+ .form-group label {
+   display: block;
+   font-weight: bold;
+   margin-bottom: 6px;
+   font-size: 14px;
+ }
+
+ .form-group input[type="text"],
+ .form-group input[type="email"],
+ .form-group select,
+ .form-group textarea {
+   width: 100%;
+   padding: 10px;
+   border: 1px solid #999;
+   font-size: 14px;
+   font-family: inherit;
+   box-sizing: border-box;
+ }
+
+ .form-group textarea {
+   resize: vertical;
+   min-height: 90px;
+ }
+
+ .btn-group button {
+   background: #008cff;
+   color: #fff;
+   border: none;
+   padding: 10px 22px;
+   font-size: 14px;
+   margin-right: 10px;
+   cursor: pointer;
+ }
+
+ .btn-group button:hover {
+   background: #00ccff;
+ }
+
+  .gallery {
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   /* gap: 20px; */
+   margin-top: 20px;
+ }
+
+ .card {
+   margin: 10px;
+   background: white;
+   border: 1px solid rgb(0, 162, 255);
+   padding: 10px;
+   text-align: center;
+ }
+
+ .card img {
+   width: 100%;
+   height: 220px;
+   object-fit: cover;
+   border: 3px solid lightgray;
+   padding: 5px;
+ }
+
+ .card h3 {
+   color: navy;
+   margin-top: 10px;
+   margin-bottom: 10px;
+ }
+
+ .card p {
+   font-size: 15px;
+ }
+
+ .footer {
+   background: #00c3ff;
+   color: #fff;
+   text-align: center;
+   padding: 14px;
+   font-size: 14px;
+ }
